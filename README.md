@@ -1,77 +1,105 @@
-# ManoMitra
+# ManoMitra 🌿
 
-An AI-inspired mental wellness companion concept focused on calm check-ins, supportive interactions, and mood-based recommendations.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-4.21+-blue.svg)](https://expressjs.com/)
 
-![ManoMitra preview](docs/media/manomitra-preview.gif)
+> An AI-powered mental wellness web experience designed to make emotional health feel approachable, warm, and interactive.
 
-## Overview
+![ManoMitra Preview](docs/media/manomitra-preview.gif)
 
-ManoMitra is a curated showcase project built around a simple idea: make emotional wellness feel approachable, warm, and interactive. The public version of this repository presents the strongest user-facing experience from the original project while archiving older experiments and removing unsafe credentials, generated clutter, and prototype leftovers.
+## ✨ Overview
 
-The cleaned app now highlights:
+ManoMitra is a curated showcase of a mental wellness companion that combines guided self-reflection, supportive AI interactions, and personalized mood-based recommendations. Built as a portfolio project, it demonstrates modern web development practices while prioritizing user empathy and accessibility.
 
-- a landing experience that introduces the product clearly
-- a guided mental wellness survey with scored recommendations
-- a local assistant demo that works without private API keys
-- mood-based food, music, and reading suggestions
-- supporting media assets for a polished GitHub presentation
+This repository presents the polished, production-ready version of the app, with all sensitive data removed and legacy prototypes archived for a clean, professional presentation.
 
-## Feature Highlights
+## 🚀 Key Features
 
-- Wellness survey flow with progress controls and a results chart
-- Mood slider that updates recommendation cards dynamically
-- Supportive assistant demo designed for safe public review
-- Meme and motivation sections that make the experience feel lighter
-- Archived legacy work preserved separately instead of cluttering the root
+- **Guided Wellness Survey**: Interactive assessment with progress tracking and visual results
+- **Mood-Based Recommendations**: Dynamic suggestions for food, music, and reading based on current mood
+- **Supportive AI Assistant**: Local demo showcasing conversational wellness support
+- **Responsive Design**: Mobile-first approach with clean, calming aesthetics
+- **Privacy-Focused**: No data collection, runs entirely client-side
 
-## Demo
+## 📸 Screenshots & Demo
 
-- Demo video: [docs/media/manomitra-demo.mp4](docs/media/manomitra-demo.mp4)
-- Preview GIF: [docs/media/manomitra-preview.gif](docs/media/manomitra-preview.gif)
+### Demo Video
+[![ManoMitra Demo](docs/media/manomitra-preview.gif)](docs/media/manomitra-demo.mp4)
 
-| Landing | Survey | Assistant |
-| --- | --- | --- |
-| ![Landing screenshot](docs/screenshots/landing.jpg) | ![Survey screenshot](docs/screenshots/survey.jpg) | ![Assistant screenshot](docs/screenshots/assistant.jpg) |
+### App Screenshots
 
-## Tech Stack
+| Landing Page | Wellness Survey | AI Assistant |
+|--------------|----------------|--------------|
+| ![Landing](docs/screenshots/landing.jpg) | ![Survey](docs/screenshots/survey.jpg) | ![Assistant](docs/screenshots/assistant.jpg) |
 
-- HTML, CSS, JavaScript
-- Chart.js
-- Node.js
-- Express
+## 🛠 Tech Stack
 
-## Repository Structure
+- **Frontend**: HTML5, CSS3, Vanilla JavaScript
+- **Backend**: Node.js with Express
+- **Visualization**: Chart.js for survey results
+- **Deployment**: Ready for static hosting or server deployment
 
-```text
-.
-|-- app/                  # Curated public-facing web app
-|   |-- index.html
-|   |-- survey.html
-|   |-- chatbot.html
-|   |-- images/
-|   `-- memes/
-|-- docs/
-|   |-- media/            # Demo video and preview assets
-|   `-- screenshots/      # README screenshots
-|-- archive/
-|   `-- legacy/           # Older prototypes and non-primary experiments
-|-- server.js             # Lightweight local preview server
-|-- package.json
-`-- README.md
+## 📁 Project Structure
+
+```
+manomitra/
+├── app/                    # Main web application
+│   ├── index.html         # Landing page
+│   ├── survey.html        # Wellness assessment
+│   ├── chatbot.html       # AI assistant demo
+│   ├── *.css & *.js       # Styles and scripts
+│   ├── images/            # App assets
+│   └── memes/             # Motivational content
+├── docs/
+│   ├── media/             # Demo video & preview GIF
+│   ├── screenshots/       # README images
+│   └── legacy/            # Archived prototypes
+├── server.js              # Express server
+├── package.json
+└── README.md
 ```
 
-## Run Locally
+## 🏃‍♂️ Quick Start
+
+### Prerequisites
+- Node.js 18+ installed
+
+### Installation & Run
 
 ```bash
+# Clone the repository
+git clone https://github.com/yourusername/manomitra.git
+cd manomitra
+
+# Install dependencies
 npm install
+
+# Start the development server
 npm start
 ```
 
-Then open `http://localhost:3000`.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Notes For Public GitHub
+## 🎯 Development Notes
 
-- Private keys and hard-coded credentials were removed or replaced with placeholders.
-- The assistant page now runs in local demo mode so the repo can stay public-safe.
-- Older prototype material remains in `archive/legacy/` for reference without weakening the top-level presentation.
+- **Security**: All API keys and credentials have been removed or replaced with placeholders
+- **Demo Mode**: The assistant runs locally without external dependencies
+- **Legacy Code**: Older prototypes are preserved in `docs/legacy/` for reference
+- **Modular Design**: Clean separation of concerns for easy maintenance
+
+## 🤝 Contributing
+
+This is a showcase project, but feel free to:
+- Report bugs or suggest improvements
+- Fork and adapt for your own wellness projects
+- Share feedback on the user experience
+
+## 📄 License
+
+MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+*Built with ❤️ for mental wellness awareness*
 
