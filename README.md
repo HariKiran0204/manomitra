@@ -14,13 +14,27 @@ ManoMitra is a curated showcase of a mental wellness companion that combines gui
 
 This repository presents the polished, production-ready version of the app, with all sensitive data removed and legacy prototypes archived for a clean, professional presentation.
 
+## 🌟 Why ManoMitra?
+
+In a world where mental health conversations are often clinical and intimidating, ManoMitra takes a different approach. Inspired by the Sanskrit word "Mano" (mind) and "Mitra" (friend), this app embodies the philosophy that emotional wellness should feel like talking to a trusted friend over chai.
+
+**The Problem**: Traditional mental health apps can feel cold and transactional. Many require subscriptions, collect personal data, or use complex jargon that alienates users.
+
+**The Solution**: A warm, accessible, and completely private wellness companion that:
+- Speaks in everyday language
+- Offers culturally relevant recommendations (Indian cuisine, music, literature)
+- Runs entirely on your device—no data leaves your browser
+- Costs nothing to use
+
+This project showcases how technology can make mental health support feel human, approachable, and culturally sensitive.
+
 ## 🚀 Key Features
 
-- **Guided Wellness Survey**: Interactive assessment with progress tracking and visual results
-- **Mood-Based Recommendations**: Dynamic suggestions for food, music, and reading based on current mood
-- **Supportive AI Assistant**: Local demo showcasing conversational wellness support
-- **Responsive Design**: Mobile-first approach with clean, calming aesthetics
-- **Privacy-Focused**: No data collection, runs entirely client-side
+- **🧠 Guided Wellness Survey**: 10 thoughtfully crafted questions with progress tracking, visual results charts, and personalized insights based on your responses
+- **🎵 Mood-Based Recommendations**: Dynamic suggestions for food (khichdi when anxious, chai when stressed), music (classical ragas, Bollywood tracks), and reading (books by Indian authors like "Ikigai" or "Atomic Habits")
+- **🤖 Supportive AI Assistant**: Local rule-based conversational interface with emotion-matched responses for anxiety, sadness, burnout, anger, and happiness—all running client-side for complete privacy
+- **📱 Responsive Design**: Mobile-first approach with clean, calming aesthetics using soft colors and gentle animations
+- **🔒 Privacy-Focused**: No data collection, no external APIs, runs entirely in your browser—your mental health data stays yours
 
 ## 📸 Screenshots & Demo
 
@@ -45,18 +59,18 @@ This repository presents the polished, production-ready version of the app, with
 ```
 manomitra/
 ├── app/                    # Main web application
-│   ├── index.html         # Landing page
-│   ├── survey.html        # Wellness assessment
+│   ├── index.html         # Landing page with mood tracker
+│   ├── survey.html        # Wellness assessment interface
 │   ├── chatbot.html       # AI assistant demo
-│   ├── *.css & *.js       # Styles and scripts
-│   ├── images/            # App assets
-│   └── memes/             # Motivational content
+│   ├── *.css & *.js       # Styles and client-side logic
+│   ├── images/            # UI assets and icons
+│   └── memes/             # 300+ motivational meme collection
 ├── docs/
 │   ├── media/             # Demo video & preview GIF
-│   ├── screenshots/       # README images
-│   └── legacy/            # Archived prototypes
-├── server.js              # Express server
-├── package.json
+│   └── screenshots/       # README images
+├── server.js              # Express server (static file serving)
+├── package.json           # Dependencies and scripts
+├── .env.example           # Environment variables template
 └── README.md
 ```
 
