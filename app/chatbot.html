@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ManoMitra | Assistant Demo</title>
+    <link rel="stylesheet" href="chatbot.css" />
+    <script src="chatbot.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">ManoMitra</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="survey.html">Survey</a></li>
+        <li><a href="chatbot.html">Assistant Demo</a></li>
+      </ul>
+    </nav>
+
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Conversation demo</p>
+        <h1>Try the ManoMitra support assistant</h1>
+        <p class="hero-copy">
+          This public repo ships with a local demo mode so the experience stays
+          safe to clone and run without private API keys.
+        </p>
+      </section>
+
+      <section class="chat-panel">
+        <div id="chatbox" class="chatbox">
+          <div class="bot-message">
+            Hi, I am ManoMitra. Tell me how your day feels, and I will respond
+            with a supportive prompt or suggestion.
+          </div>
+        </div>
+
+        <div class="composer">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Example: I feel overwhelmed and need a reset."
+          />
+          <button id="send-button" type="button">Send</button>
+        </div>
+
+        <p class="note">
+          Demo note: this is a local scripted assistant for portfolio review,
+          not a crisis support tool.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

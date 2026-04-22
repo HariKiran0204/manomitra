@@ -1,0 +1,21 @@
+{
+  "name": "manomitra-showcase",
+  "version": "1.0.0",
+  "description": "A curated GitHub showcase for ManoMitra, an AI-powered mental wellness web experience.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "mental-health",
+    "wellness",
+    "ai",
+    "javascript",
+    "express"
+  ],
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

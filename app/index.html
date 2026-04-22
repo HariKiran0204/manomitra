@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ManoMitra | Mental Wellness Companion</title>
+    <link rel="stylesheet" href="home.css" />
+    <script src="home.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">ManoMitra</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="survey.html">Wellness Survey</a></li>
+        <li><a href="chatbot.html">Assistant Demo</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h2 id="welcomeMessage">A calm digital space for everyday mental wellness.</h2>
+
+      <div class="feature-box">
+        <img src="survey.jpg" alt="Survey flow preview" />
+        <div class="feature-content">
+          <h3>Guided wellness check-in</h3>
+          <p>
+            Walk through a lightweight self-reflection survey and receive
+            recommendations tailored to how you feel today.
+          </p>
+          <button>
+            <a href="survey.html" style="text-decoration: none; color: #fff">Open Survey</a>
+          </button>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <img src="assistant.jpeg" alt="Assistant preview" />
+        <div class="feature-content">
+          <h3>Supportive assistant demo</h3>
+          <p>
+            Try a local conversation demo that shows how ManoMitra can respond
+            with grounding prompts, encouragement, and next-step guidance.
+          </p>
+          <button>
+            <a href="chatbot.html" style="text-decoration: none; color: #fff">Open Assistant</a>
+          </button>
+        </div>
+      </div>
+
+      <div class="desp-box">
+        <img src="quote.png" alt="Motivational quote card" />
+        <div class="desp-content">
+          <h3>Daily encouragement</h3>
+          <p id="quote-text">Small steps still count as progress.</p>
+          <button id="refresh-btn">Refresh Quote</button>
+        </div>
+      </div>
+
+      <div class="desp-box2">
+        <img id="memeImage" src="memes/0.jpg" alt="Wellness meme" />
+        <div class="desp-content2">
+          <h3>Lighten the mood</h3>
+          <p>A quick meme break adds a playful moment to the experience.</p>
+          <button onclick="generateMeme()">Show Another Meme</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <h2>What ManoMitra is built to do</h2>
+      <div class="features-container">
+        <div class="features-text">
+          <p>
+            <span>ManoMitra</span> is a concept web product focused on
+            accessible emotional support, simple self-check-ins, and helpful
+            wellness nudges.
+          </p>
+          <p>
+            The project combines a friendly interface, mood-based content, a
+            survey journey, and a conversational support surface into one
+            cohesive prototype.
+          </p>
+          <p>
+            This curated repo keeps the strongest user-facing flow visible while
+            archiving older experiments and setup leftovers.
+          </p>
+        </div>
+        <div class="image">
+          <img src="robo_img.png" alt="Illustration for ManoMitra" />
+        </div>
+      </div>
+    </div>
+
+    <div class="emoji-tracker">
+      <h3>Mood tracker</h3>
+      <input type="range" min="0" max="100" value="50" id="moodSlider" />
+      <div class="emoji-display">
+        <span id="emoji">Steady</span>
+      </div>
+    </div>
+
+    <div class="recommendation-hub" id="recommendation-hub">
+      <h3>Personalized recommendation board</h3>
+      <div id="detailed-recommendations">
+        <p>Use the mood slider to explore gentle suggestions for food, music, and reading.</p>
+      </div>
+
+      <div class="recommendation-grid">
+        <div class="recommendation-section" id="food-content">
+          <h4>Food suggestions</h4>
+          <img id="food-image" src="images/salad.jpg" alt="Food suggestion" />
+        </div>
+
+        <div class="recommendation-section" id="music-content">
+          <h4>Music recommendations</h4>
+          <img id="music-image" src="images/lofi.jpg" alt="Music suggestion" />
+        </div>
+
+        <div class="recommendation-section" id="book-content">
+          <h4>Book recommendations</h4>
+          <img id="book-image" src="images/TPON_Cover_LG.jpg" alt="Book suggestion" />
+        </div>
+      </div>
+      <button class="chatbot-btn" onclick="openChatBot()">Continue to the assistant</button>
+    </div>
+  </body>
+</html>
